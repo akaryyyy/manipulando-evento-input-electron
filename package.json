@@ -1,0 +1,15 @@
+{
+  "name": "manipulando-evento-input-electron",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "Diogo Souza",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "electron": "^41.6.1"
+  }
+}

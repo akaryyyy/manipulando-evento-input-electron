@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Contador de caracteres</title>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Contador de caracteres</h1>
+
+        <input id="input" placeholder="Digite o texto" maxlength="50">
+            
+        <button id="btnLimpar">Limpar</button>
+
+        <div id="resultado">0 / 50</div>
+    </div>
+
+    <script>
+        const inputTexto = document.getElementById('input')
+        const buttonLimpar = document.getElementById('btnLimpar')
+        const resultado = document.getElementById('resultado')
+
+        const limite = 50
+
+        function limparCampo(){
+            inputTexto.value = ''
+            contadorCaracteres()
+        }
+
+        function contadorCaracteres(){
+
+            const total = inputTexto.value.length
+
+            resultado.textContent = `${total} / ${limite}`
+
+            if(total >= limite){
+                resultado.classList.add('limite')
+            } else {
+                resultado.classList.remove('limite')
+            }
+        }
+
+        inputTexto.addEventListener('input', contadorCaracteres)
+        buttonLimpar.addEventListener('click', limparCampo)
+
+    </script>
+
+</body>
+</html>
